@@ -1,0 +1,24 @@
+h1 {
+    border: 5px double red;
+    border-radius: 20px 0 50px 0;
+}
+
+P{ border-style: solid;}
+
+.dashed{border-bottom-style: dashed;}
+
+.dotted{border-top: 2px dotted red;}
+
+.groove{border: 2px groove;}
+
+.hidden{border: hidden;}
+
+.insert{border: 5px insert;}
+
+.none{border: none;}
+
+.outset{border: 5px outset;}
+
+.ridge{border: 5px ridge;}
+
+.solid{border-color: red blueviolet lightgreen;}
